@@ -4,7 +4,7 @@ STORYBOARD – AI SMART FRIDGE
 Name: Vansh
 Course: B.Tech R & AI
 College: MRU
-Batch: 2K25CSUN06027
+Batch: MRU-INEC-0825-CSE2029
 Task No: 6
 
 ## Description:
